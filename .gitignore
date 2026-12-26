@@ -1,0 +1,13 @@
+# Downloaded and generated data (notebook 01 downloads it again)
+data/*
+!data/.gitkeep
+
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Secrets and system files
+.env
+.DS_Store
